@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
-const SITE_URL = "https://marketpulseindia.netlify.app";
+const SITE_URL = "https://stockmarketindian.netlify.app";
 
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), "utf8"));
 const writeOut = (rel, content) => {
@@ -74,11 +74,23 @@ function renderBreadcrumbs(crumbs) {
 }
 
 function renderAdBanner() {
-  return `<div class="ad-slot ad-slot-banner" data-ad-slot="display-banner" aria-label="Advertisement"><span class="ad-label">Sponsored</span></div>`;
+  return `<aside class="ad-slot ad-slot-banner" aria-label="Advertisement"><span class="ad-label">Sponsored</span><div class="ad-slot-banner-box"><script>
+  atOptions = {
+    'key' : 'b03af219068d04d67399beadd29f460f',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+  };
+</script><script data-cfasync="false" src="https://bicea.org/22/b03af219068d04d67399beadd29f460f"></script></div></aside>`;
 }
 
 function renderAdNative() {
-  return `<div class="ad-slot ad-slot-native" data-ad-slot="native-banner" aria-label="Advertisement"><span class="ad-label">Sponsored</span></div>`;
+  return `<aside class="ad-slot ad-slot-native" aria-label="Advertisement"><span class="ad-label">Sponsored</span><script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/811891896454ab809c512ffac7810261"></script><div id="container-811891896454ab809c512ffac7810261"></div></aside>`;
+}
+
+function renderAdSmartlink() {
+  return `<aside class="ad-smartlink-bar" aria-label="Sponsored Link"><span><span class="badge badge-muted">Sponsored</span> Partner Financial Resources &amp; Offers</span><a href="https://arwf.org/4/2e45e8d24a1131558bab4cc4b042c4cc" target="_blank" rel="noopener noreferrer sponsored nofollow">Visit Sponsored Resource &rarr;</a></aside>`;
 }
 
 function renderPage({
@@ -118,6 +130,7 @@ function renderPage({
 <meta name="theme-color" content="#080D16">
 <link rel="stylesheet" href="/css/styles.v1.min.css">
 ${jsonLd}
+<script data-cfasync="false" async src="https://afders.org/1/a97b5c9e6099bce2324a66064d0f340e"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -136,6 +149,7 @@ ${jsonLd}
   <div class="container">
     ${renderBreadcrumbs(breadcrumbs)}
     ${body}
+    ${renderAdSmartlink()}
   </div>
 </main>
 <footer class="site-footer">
@@ -178,8 +192,7 @@ ${jsonLd}
     </div>
   </div>
 </footer>
-<script src="/js/ads-config.js" defer></script>
-<script src="/js/ads.v1.min.js" defer></script>
+<script data-cfasync="false" src="https://bicea.org/14/d99778b1ea607dd4a1a525450c4b4978"></script>
 </body>
 </html>`;
 }

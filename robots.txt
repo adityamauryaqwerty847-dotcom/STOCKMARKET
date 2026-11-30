@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://marketpulseindia.netlify.app/sitemap.xml
+Sitemap: https://stockmarketindian.netlify.app/sitemap.xml

@@ -681,28 +681,62 @@ details p {
   font-size: 0.9rem;
 }
 
-/* Adsterra Containers (Hidden by default when disabled; CLS-safe when active) */
+/* Adsterra Containers (Visible, CLS-safe, responsive, no mobile overflow) */
 .ad-slot {
-  display: none;
-  margin: 1.25rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 1.25rem auto;
   text-align: center;
   background: var(--surface);
   border: 1px dashed var(--border);
   border-radius: var(--radius);
-  padding: 0.5rem;
-  overflow: hidden;
-}
-
-.ad-slot.is-enabled {
-  display: block;
+  padding: 0.5rem 0;
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 .ad-slot-banner {
-  min-height: 90px;
+  min-height: 76px;
+}
+
+.ad-slot-banner-box {
+  width: 320px;
+  min-height: 50px;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .ad-slot-native {
   min-height: 120px;
+  padding: 0.5rem 0.75rem;
+}
+
+.ad-slot-native > div[id^="container-"] {
+  width: 100%;
+  max-width: 100%;
+}
+
+.ad-smartlink-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+  margin: 1.25rem 0;
+  font-size: 0.875rem;
+}
+
+.ad-smartlink-bar a {
+  font-weight: 600;
+  color: var(--accent);
 }
 
 .ad-label {

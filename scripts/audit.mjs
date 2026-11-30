@@ -26,6 +26,7 @@ function measure(rel) {
 const htmlFiles = walkHtml(ROOT);
 let brokenLinks = 0;
 let seoMissing = 0;
+let adIssues = 0;
 
 for (const file of htmlFiles) {
   const html = fs.readFileSync(file, "utf8");
@@ -40,6 +41,38 @@ for (const file of htmlFiles) {
   ) {
     console.error(`SEO tag missing in ${rel}`);
     seoMissing++;
+  }
+
+  // Check Adsterra duplicate IDs / scripts / execution order
+  const count = (needle) => html.split(needle).length - 1;
+  if (count("afders.org/1/a97b5c9e6099bce2324a66064d0f340e") !== 1) {
+    console.error(`Popunder count != 1 in ${rel}`);
+    adIssues++;
+  }
+  if (count("bicea.org/14/d99778b1ea607dd4a1a525450c4b4978") !== 1) {
+    console.error(`Social Bar count != 1 in ${rel}`);
+    adIssues++;
+  }
+  if (count('id="container-811891896454ab809c512ffac7810261"') > 1) {
+    console.error(`Duplicate Native Banner ID in ${rel}`);
+    adIssues++;
+  }
+  const bannerCount = count("bicea.org/22/b03af219068d04d67399beadd29f460f");
+  if (bannerCount > 1) {
+    console.error(`Duplicate 320x50 Banner in ${rel}`);
+    adIssues++;
+  }
+  if (bannerCount === 1) {
+    const optIdx = html.indexOf("atOptions = {");
+    const srcIdx = html.indexOf("bicea.org/22/b03af219068d04d67399beadd29f460f");
+    if (optIdx === -1 || optIdx > srcIdx) {
+      console.error(`atOptions not initialized before banner script in ${rel}`);
+      adIssues++;
+    }
+  }
+  if (!html.includes('href="https://arwf.org/4/2e45e8d24a1131558bab4cc4b042c4cc"')) {
+    console.error(`Smartlink missing in ${rel}`);
+    adIssues++;
   }
 
   // Check internal hrefs
@@ -78,18 +111,17 @@ console.log(`=== INTEGRITY CHECK ===`);
 console.log(`HTML pages checked: ${htmlFiles.length}`);
 console.log(`Broken internal links: ${brokenLinks}`);
 console.log(`SEO metadata issues: ${seoMissing}`);
+console.log(`Ad integration issues: ${adIssues}`);
 
 console.log(`\n=== SHARED STATIC ASSETS (Bytes) ===`);
 console.log(`CSS (styles.v1.min.css): raw=${css.raw} B, gzip=${css.gzip} B, brotli=${css.brotli} B`);
-console.log(`JS Config (ads-config.js): raw=${jsCfg.raw} B, gzip=${jsCfg.gzip} B, brotli=${jsCfg.brotli} B`);
-console.log(`JS Loader (ads.v1.min.js): raw=${jsLoader.raw} B, gzip=${jsLoader.gzip} B, brotli=${jsLoader.brotli} B`);
 console.log(`Favicon (favicon.svg): raw=${svg.raw} B, gzip=${svg.gzip} B, brotli=${svg.brotli} B`);
 
-const sharedBrotli = css.brotli + jsCfg.brotli + jsLoader.brotli + svg.brotli;
-const sharedGzip = css.gzip + jsCfg.gzip + jsLoader.gzip + svg.gzip;
+const sharedBrotli = css.brotli + svg.brotli;
+const sharedGzip = css.gzip + svg.gzip;
 console.log(`Total Shared Assets: gzip=${(sharedGzip / 1024).toFixed(2)} KB, brotli=${(sharedBrotli / 1024).toFixed(2)} KB`);
 
-console.log(`\n=== PAGE-BY-PAGE FIRST-VISIT TRANSFER (HTML + Shared Assets, 5 requests) ===`);
+console.log(`\n=== PAGE-BY-PAGE FIRST-VISIT TRANSFER (HTML + Shared Assets, 3 first-party requests) ===`);
 for (const p of keyPages) {
   const m = measure(p);
   const totalGzipKB = ((m.gzip + sharedGzip) / 1024).toFixed(2);
@@ -97,6 +129,6 @@ for (const p of keyPages) {
   console.log(`${p.padEnd(34)} HTML(br)=${(m.brotli / 1024).toFixed(2)} KB | Total(gzip)=${totalGzipKB} KB | Total(br)=${totalBrotliKB} KB`);
 }
 
-if (brokenLinks > 0 || seoMissing > 0) {
+if (brokenLinks > 0 || seoMissing > 0 || adIssues > 0) {
   process.exit(1);
 }
