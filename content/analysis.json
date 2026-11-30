@@ -1,0 +1,202 @@
+[
+  {
+    "slug": "indian-economy-overview",
+    "title": "Indian Economy Overview: Structural Drivers & Macro Indicators",
+    "category": "Macroeconomics",
+    "description": "An educational framework for understanding India's GDP composition, demographic dividend, public capex, and external balance.",
+    "date": "2026-11-22",
+    "readTime": "5 min read",
+    "sections": [
+      {
+        "heading": "Anatomy of India's Economic Growth",
+        "paragraphs": [
+          "India's economy is primarily driven by domestic private consumption, services exports, and public-sector infrastructure investment. Unlike purely export-led economies, domestic demand provides a structural cushion during global slowdowns.",
+          "Key macro indicators studied by analysts include real GDP growth, Index of Industrial Production (IIP), Purchasing Managers' Index (PMI), GST collections, and CPI inflation."
+        ]
+      },
+      {
+        "heading": "Structural Pillars to Study",
+        "list": [
+          "Digital Public Infrastructure: UPI, Aadhaar, and account aggregators lowering formalization costs.",
+          "Infrastructure Capex: Highways, railways, ports, and renewable grids improving logistics efficiency.",
+          "External Account: Balance between merchandise trade deficits, services exports, and remittances."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "banking-industry-analysis",
+    "title": "Banking Industry Analysis: Margin Cycles, Credit Quality & Digital Scale",
+    "category": "Sector Analysis",
+    "description": "How to analyze Indian banks across interest rate cycles, deposit franchises, and asset quality metrics.",
+    "date": "2026-11-19",
+    "readTime": "5 min read",
+    "sections": [
+      {
+        "heading": "How Banks Make Money",
+        "paragraphs": [
+          "Banking is the financial backbone of an economy. Banks gather low-cost deposits and deploy them into retail, MSME, and corporate loans. Their profitability hinges on three levers: Net Interest Margin (NIM), Operating Efficiency (Cost-to-Income), and Credit Costs.",
+          "Historically, Indian banking has moved through distinct credit cycles where rapid corporate lending was followed by NPA cleanup and subsequent balance-sheet strengthening."
+        ]
+      },
+      {
+        "heading": "Analytical Checklist for Banking",
+        "list": [
+          "Deposit Franchise: High CASA share and granular retail term deposits provide funding stability.",
+          "Valuation Multiple: Analysts typically use Price-to-Book (P/B) alongside Return on Equity (ROE) rather than P/E alone.",
+          "Asset Quality Buffers: Strong Provision Coverage Ratio (PCR) cushions unexpected credit shocks."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "it-industry-analysis",
+    "title": "IT Industry Analysis: Offshoring, Margin Levers & AI Transition",
+    "category": "Sector Analysis",
+    "description": "Understanding how Indian IT services companies scale globally, manage utilization, and adapt to cloud and AI automation.",
+    "date": "2026-11-16",
+    "readTime": "5 min read",
+    "sections": [
+      {
+        "heading": "The Global Delivery Model",
+        "paragraphs": [
+          "India's IT services industry built global scale by combining skilled engineering talent with cost-efficient offshore delivery. Over decades, firms evolved from basic application maintenance to cloud architecture, cybersecurity, and enterprise AI integration.",
+          "Because IT companies require minimal physical capital, they typically generate high Return on Equity and substantial free cash flow."
+        ]
+      },
+      {
+        "heading": "Key Risks and Indicators",
+        "list": [
+          "Client Geography Concentration: Heavy dependence on US and European enterprise IT budgets.",
+          "AI Productivity Shift: Automation changes traditional headcount-linked billing models.",
+          "Deal Pipeline: Total Contract Value (TCV) indicates medium-term revenue visibility."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "automobile-industry-analysis",
+    "title": "Automobile Industry Analysis: Cyclicality, EVs & Operating Leverage",
+    "category": "Sector Analysis",
+    "description": "A guide to evaluating two-wheelers, passenger vehicles, and commercial vehicles across demand and commodity cycles.",
+    "date": "2026-11-13",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "Sub-Segments of Indian Auto",
+        "paragraphs": [
+          "The Indian automobile sector spans two-wheelers, passenger vehicles (hatchbacks, sedans, SUVs), commercial vehicles (trucks, buses), and tractors. Each sub-segment responds to different economic triggers — from rural farm incomes to urban financing rates and freight activity.",
+          "Because auto manufacturing carries high fixed plant costs, volume growth creates strong operating leverage."
+        ]
+      },
+      {
+        "heading": "What Analysts Monitor",
+        "list": [
+          "Product Mix: Shift toward higher-margin SUVs and premium motorcycles.",
+          "Powertrain Transition: Capital allocation between ICE, CNG, hybrid, and electric platforms.",
+          "Commodity Costs: Steel, aluminium, and battery cell prices."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "energy-sector-analysis",
+    "title": "Energy Sector Analysis: Oil & Gas, Refining & Renewable Transition",
+    "category": "Sector Analysis",
+    "description": "How upstream exploration, refining margins, city gas distribution, and solar/green hydrogen investments fit together.",
+    "date": "2026-11-10",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "Traditional vs. Transition Energy",
+        "paragraphs": [
+          "India's energy landscape combines conventional oil refining, natural gas pipelines, and coal-based power with rapid expansion in solar, wind, and battery storage capacity.",
+          "Upstream producers benefit when crude prices rise (subject to windfall or pricing regulations), while downstream refiners and marketing firms focus on refining spreads and retail fuel margins."
+        ]
+      },
+      {
+        "heading": "Analytical Factors",
+        "list": [
+          "Gross Refining Margins (GRM): Benchmark spread between refined fuels and crude input.",
+          "Regulated Return Models: Power transmission and regulated utilities often earn fixed regulated ROEs.",
+          "Capex Payback: Long-duration renewable projects depend heavily on financing costs."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pharma-sector-analysis",
+    "title": "Pharmaceutical Sector Analysis: Domestic Formulations vs. US Generics",
+    "category": "Sector Analysis",
+    "description": "Understanding India's 'Pharmacy of the World': chronic therapies, USFDA plant compliance, and R&D pipelines.",
+    "date": "2026-11-06",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "Two Distinct Revenue Engines",
+        "paragraphs": [
+          "Most large Indian pharmaceutical companies balance two major markets: branded domestic formulations (prescribed in India with steady chronic-care growth) and export generics (especially to the US and Europe).",
+          "While domestic chronic therapies (cardiology, diabetes) offer predictable cash flows, US generics can experience price erosion offset by complex specialty launches."
+        ]
+      },
+      {
+        "heading": "Key Pharma Variables",
+        "list": [
+          "USFDA Compliance: Plant inspection outcomes (Form 483 observations or warning letters) are critical.",
+          "R&D Spend: Percentage of sales invested in complex generics, biosimilars, and specialty drugs.",
+          "Active Pharmaceutical Ingredients (API): Backward integration reduces supply chain risk."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "understanding-market-corrections",
+    "title": "Understanding Market Corrections: Causes, History & Investor Behavior",
+    "category": "Market Psychology",
+    "description": "Why 10%–20% market pullbacks occur regularly in healthy bull markets and how disciplined investors prepare for them.",
+    "date": "2026-11-03",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "What Is a Market Correction?",
+        "paragraphs": [
+          "A market correction is commonly defined as a decline of 10% or more from a recent peak. Unlike prolonged bear markets tied to deep recessions, corrections often reset stretched valuations and excessive short-term optimism.",
+          "Historically, equity indices across global and Indian markets experience temporary 10% pullbacks even during multi-year upward trends."
+        ]
+      },
+      {
+        "heading": "Constructive Ways to Approach Corrections",
+        "list": [
+          "Focus on Business Fundamentals: Distinguish temporary price drops from permanent earnings impairment.",
+          "Avoid Forced Selling: Maintain an emergency fund outside equity markets.",
+          "Rebalancing: Periodic portfolio rebalancing naturally trims overextended assets and adds to underweighted ones."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "understanding-market-volatility",
+    "title": "Understanding Market Volatility: India VIX, Risk & Time Horizon",
+    "category": "Market Psychology",
+    "description": "Learn what volatility actually measures, how India VIX works, and why time horizon changes how you experience market swings.",
+    "date": "2026-11-01",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "Volatility Is Not Permanent Loss",
+        "paragraphs": [
+          "Volatility measures the speed and magnitude of price fluctuations around an average. In Indian markets, India VIX reflects expected near-term volatility derived from NIFTY option prices.",
+          "For short-term traders, high volatility increases stop-loss risk. For long-term investors with diversified portfolios and multi-year horizons, short-term volatility is simply the price of admission for higher long-term equity returns."
+        ]
+      },
+      {
+        "heading": "Practical Risk Principles",
+        "list": [
+          "Match Horizon to Asset Class: Money needed within 1–3 years generally does not belong in volatile equities.",
+          "Diversification Across Sectors: Reduces single-stock or single-sector shocks.",
+          "Position Sizing: Never concentrate an oversized share of net worth in a speculative idea."
+        ]
+      }
+    ]
+  }
+]

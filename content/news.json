@@ -1,0 +1,192 @@
+[
+  {
+    "slug": "rbi-monetary-framework-and-liquidity-basics",
+    "title": "Understanding RBI's Monetary Policy Framework and Liquidity Tools",
+    "description": "An educational briefing on how the Reserve Bank of India uses the repo rate, CRR, and open market operations to balance inflation and growth.",
+    "date": "2026-11-24",
+    "category": "Indian Economy",
+    "source": "Compiled from RBI Monetary Policy Educational Releases",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "Why RBI Policy Matters to Equity Investors",
+        "paragraphs": [
+          "The Reserve Bank of India (RBI) sets the benchmark policy repo rate through its Monetary Policy Committee (MPC). Changes in the repo rate influence borrowing costs across banks, non-banking financial companies (NBFCs), and corporate India.",
+          "Under India's flexible inflation-targeting framework, the RBI aims to keep Consumer Price Index (CPI) inflation within a defined tolerance band while supporting economic growth."
+        ]
+      },
+      {
+        "heading": "Key Policy Instruments to Watch",
+        "list": [
+          "Repo Rate: The rate at which the RBI lends short-term funds to commercial banks against government securities.",
+          "Standing Deposit Facility (SDF): Absorbs excess liquidity from the banking system without requiring collateral.",
+          "Cash Reserve Ratio (CRR): The share of deposits banks must hold with the RBI, directly affecting lendable funds.",
+          "Open Market Operations (OMO): Buying or selling government bonds to manage durable system liquidity."
+        ]
+      },
+      {
+        "heading": "Sectoral Impact Overview",
+        "paragraphs": [
+          "Rate-sensitive sectors such as banking, automobiles, real estate, and infrastructure often respond to shifts in the interest-rate cycle. Investors studying macroeconomics typically track MPC commentary on liquidity stance alongside CPI and GDP projections."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "indian-banking-credit-deposit-dynamics",
+    "title": "Indian Banking Sector: Understanding Credit Growth vs. Deposit Mobilization",
+    "description": "A structural look at how Indian banks balance loan book expansion, deposit growth, Net Interest Margins (NIM), and asset quality.",
+    "date": "2026-11-21",
+    "category": "Banking Sector",
+    "source": "Compiled from RBI Financial Stability & Sectoral Educational Notes",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "The Credit-to-Deposit (CD) Ratio",
+        "paragraphs": [
+          "When loan demand grows faster than retail and corporate deposits, banks' Credit-to-Deposit (CD) ratio rises. A higher CD ratio encourages banks to compete for term deposits, which can gradually increase their cost of funds.",
+          "Analysts monitor Current Account Savings Account (CASA) ratios because low-cost CASA deposits help protect Net Interest Margins (NIMs) during competitive deposit cycles."
+        ]
+      },
+      {
+        "heading": "Asset Quality & Capital Adequacy",
+        "list": [
+          "GNPA & NNPA: Gross and Net Non-Performing Assets measure stressed loans before and after provisions.",
+          "Provision Coverage Ratio (PCR): Indicates the buffer a bank has already set aside against bad loans.",
+          "CAR / CRAR: Capital Adequacy Ratio measures a bank's capital strength relative to risk-weighted assets."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "indian-it-services-ai-and-cloud-transition",
+    "title": "Indian IT Sector: How Enterprise Cloud & AI Deals Shape Revenue Visibility",
+    "description": "An educational overview of Total Contract Value (TCV), utilization rates, and offshore delivery models in India's technology services industry.",
+    "date": "2026-11-18",
+    "category": "IT Sector",
+    "source": "Compiled from Industry Association & Annual Report Disclosures",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "Reading IT Services Deal Pipelines",
+        "paragraphs": [
+          "Large Indian IT exporters derive a substantial portion of revenue from North America and Europe across Banking, Financial Services, Insurance (BFSI), retail, and manufacturing clients.",
+          "Rather than focusing only on quarterly revenue, long-term learners examine Total Contract Value (TCV) bookings, book-to-bill ratios, and client pyramid progression."
+        ]
+      },
+      {
+        "heading": "Margin Levers in Technology Services",
+        "list": [
+          "Employee Utilization: Percentage of billable staff actively deployed on client projects.",
+          "Attrition Rate: Voluntary employee turnover, which affects hiring and training expenses.",
+          "Currency Sensitivity: Since contracts are often billed in USD, EUR, or GBP, INR exchange-rate movements influence reported rupee margins."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "indian-automobile-sector-ev-and-premiumization",
+    "title": "Automobile Sector Briefing: Powertrain Mix, Premiumization, and Rural Demand",
+    "description": "Key educational indicators in India's auto industry: wholesale dispatches, SUV mix, EV transition, and commodity input costs.",
+    "date": "2026-11-15",
+    "category": "Automobile Sector",
+    "source": "Compiled from SIAM & Industry Educational Publications",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "Understanding Auto Volume Metrics",
+        "paragraphs": [
+          "Indian automakers report monthly wholesale dispatches (factory-to-dealer) while dealer associations track retail registrations (Vahan data). Comparing both helps distinguish genuine consumer demand from dealer inventory buildup.",
+          "Across passenger vehicles and two-wheelers, rising demand for utility vehicles and higher-capacity models has lifted average selling prices (ASPs)."
+        ]
+      },
+      {
+        "heading": "Electrification and Input Costs",
+        "list": [
+          "EV & Hybrid Mix: Gradual adoption of electric two-wheelers, passenger EVs, and CNG/hybrid powertrains.",
+          "Raw Material Basket: Steel, aluminium, copper, and rubber prices directly impact operating margins.",
+          "Monsoon & Rural Sentiment: Entry-level two-wheelers and tractors remain closely linked to agricultural cash flows."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sebi-ipo-disclosure-and-retail-framework",
+    "title": "IPO Developments: How SEBI's DRHP Disclosures Protect Retail Investors",
+    "description": "Learn how to read a Draft Red Herring Prospectus (DRHP), Offer for Sale (OFS) vs. Fresh Issue, and anchor investor lock-in rules.",
+    "date": "2026-11-12",
+    "category": "IPO Developments",
+    "source": "Compiled from SEBI ICDR Regulations & Exchange Investor Guides",
+    "readTime": "5 min read",
+    "sections": [
+      {
+        "heading": "Fresh Issue vs. Offer for Sale (OFS)",
+        "paragraphs": [
+          "Every Indian Initial Public Offering (IPO) specifies how proceeds will be used. In a Fresh Issue, new shares are created and capital goes directly into the company for debt reduction, capex, or working capital.",
+          "In an Offer for Sale (OFS), existing promoters or early investors sell their stake to the public, and the company receives no new cash from that portion."
+        ]
+      },
+      {
+        "heading": "Checklist for Reading a DRHP",
+        "list": [
+          "Risk Factors: Legal proceedings, customer concentration, and regulatory dependencies.",
+          "Objects of the Issue: Exactly how fresh capital will be deployed.",
+          "Peer Comparison: Valuation multiples relative to listed industry peers.",
+          "Promoter Shareholding: Post-issue promoter holding and lock-in schedules."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "global-interest-rates-and-fpi-flows",
+    "title": "Global Market Developments: How Global Rate Cycles Influence Emerging Markets",
+    "description": "An educational guide to US Treasury yields, Foreign Portfolio Investor (FPI) flows, and domestic institutional resilience.",
+    "date": "2026-11-08",
+    "category": "Global Markets",
+    "source": "Compiled from Global Central Bank & SEBI FPI Educational Data",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "Why Global Bond Yields Matter",
+        "paragraphs": [
+          "Global institutional allocators compare expected returns across markets against US Treasury yields, often treated as a global risk-free benchmark. When global yields rise sharply, capital allocation to emerging markets can become more selective.",
+          "In India, Domestic Institutional Investors (DIIs) — including mutual funds, insurers, and pension funds — have increasingly balanced foreign portfolio flows through steady Systematic Investment Plan (SIP) inflows."
+        ]
+      },
+      {
+        "heading": "Key Global Variables",
+        "list": [
+          "US Federal Reserve Policy: Influences global dollar liquidity and risk appetite.",
+          "Crude Oil Prices: India imports the majority of its crude oil, making energy prices critical for the current account deficit and inflation.",
+          "Currency Stability: USD/INR movements affect both import bills and export competitiveness."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "corporate-capital-allocation-buybacks-and-dividends",
+    "title": "Corporate Announcements: Understanding Buybacks, Dividends, and Capex Cycles",
+    "description": "How to interpret corporate actions — capacity expansion, bonus issues, stock splits, dividends, and share buybacks.",
+    "date": "2026-11-04",
+    "category": "Corporate Announcements",
+    "source": "Compiled from NSE/BSE Corporate Action Educational Guides",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "How Companies Deploy Free Cash Flow",
+        "paragraphs": [
+          "Profitable companies face a fundamental capital allocation choice: reinvest earnings into new capacity (capex), pay down debt, acquire complementary businesses, or return surplus cash to shareholders via dividends and buybacks.",
+          "Distinguishing between value-creating capital allocation and cosmetic corporate actions is a core skill in fundamental research."
+        ]
+      },
+      {
+        "heading": "Common Corporate Actions Explained",
+        "list": [
+          "Stock Split & Bonus Issue: Increase share count and lower per-share price to improve liquidity, without changing underlying business value.",
+          "Share Buyback: Company repurchases its own shares, reducing share count and potentially lifting Earnings Per Share (EPS).",
+          "Capex Announcement: Signals management's long-term demand outlook, though execution timelines and Return on Capital Employed (ROCE) matter."
+        ]
+      }
+    ]
+  }
+]

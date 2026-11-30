@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "what-is-stock-market",
+    "title": "What Is the Stock Market?",
+    "category": "Foundations",
+    "description": "A beginner-friendly explanation of how stock markets connect companies seeking growth capital with investors buying ownership stakes.",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "Core Concept",
+        "paragraphs": [
+          "The stock market is an organized marketplace where buyers and sellers trade shares (ownership units) of publicly listed companies. In India, regulated stock exchanges ensure transparent price discovery, standardized settlement, and investor protection.",
+          "It consists of two parts: the Primary Market, where companies issue new shares to raise capital (such as an IPO), and the Secondary Market, where investors trade existing shares among themselves."
+        ]
+      },
+      {
+        "heading": "Why Does the Stock Market Exist?",
+        "list": [
+          "For Businesses: Raises long-term equity capital without taking on mandatory debt repayments.",
+          "For Investors: Offers an opportunity to participate in long-term economic and corporate growth.",
+          "For the Economy: Allocates capital efficiently toward productive industries."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-is-nse",
+    "title": "What Is NSE (National Stock Exchange)?",
+    "category": "Indian Exchanges",
+    "description": "Learn about India's largest stock exchange by trading volume, its electronic order-matching system, and its flagship NIFTY 50 index.",
+    "readTime": "3 min read",
+    "sections": [
+      {
+        "heading": "Overview of NSE",
+        "paragraphs": [
+          "The National Stock Exchange of India (NSE), headquartered in Mumbai and established in 1992, pioneered fully automated screen-based electronic trading in India. It is regulated by the Securities and Exchange Board of India (SEBI).",
+          "NSE operates across equities, equity derivatives, currency derivatives, debt, and exchange-traded funds (ETFs), with clearing and settlement handled through NSE Clearing."
+        ]
+      },
+      {
+        "heading": "Key Highlights",
+        "list": [
+          "Flagship Index: NIFTY 50, tracking 50 large, liquid Indian companies.",
+          "Trading Hours: Regular equity market runs 9:15 AM to 3:30 PM IST (Monday to Friday, excluding exchange holidays).",
+          "Settlement Cycle: Operates on a T+1 settlement cycle for equities."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-is-bse",
+    "title": "What Is BSE (Bombay Stock Exchange)?",
+    "category": "Indian Exchanges",
+    "description": "Explore Asia's oldest stock exchange, its historic Dalal Street roots, thousands of listed companies, and the SENSEX benchmark.",
+    "readTime": "3 min read",
+    "sections": [
+      {
+        "heading": "Overview of BSE",
+        "paragraphs": [
+          "Established in 1875 on Dalal Street in Mumbai, BSE is Asia's oldest stock exchange. It provides an electronic trading platform (BOLT) for equities, mutual funds (BSE StAR MF), SMEs, and debt instruments.",
+          "BSE hosts one of the largest numbers of listed companies globally, ranging from India's largest conglomerates to emerging small and mid-cap enterprises."
+        ]
+      },
+      {
+        "heading": "Key Highlights",
+        "list": [
+          "Flagship Index: BSE SENSEX, tracking 30 established, financially sound companies.",
+          "SME Platform: Enables smaller growing enterprises to access public equity capital.",
+          "Regulation: Supervised by SEBI with strict listing and disclosure norms."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-is-nifty-50",
+    "title": "What Is NIFTY 50?",
+    "category": "Market Indices",
+    "description": "Understand how the NIFTY 50 index works, how companies are selected using free-float market capitalization, and what it represents.",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "How NIFTY 50 Works",
+        "paragraphs": [
+          "NIFTY 50 is the flagship benchmark index of the National Stock Exchange (NSE). It tracks the performance of 50 of the largest and most liquid Indian companies across major economic sectors such as banking, IT, energy, consumer goods, and automobiles.",
+          "The index uses a free-float market capitalization methodology, meaning a company's weight depends on the value of shares readily available for public trading rather than promoter-locked shares."
+        ]
+      },
+      {
+        "heading": "Why Investors Track NIFTY 50",
+        "list": [
+          "Market Barometer: Reflects broad institutional sentiment toward large-cap Indian equities.",
+          "Rebalancing: Reviewed semi-annually so declining companies are replaced by growing leaders.",
+          "Index Investing: Forms the basis for popular low-cost NIFTY 50 index funds and ETFs."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-is-sensex",
+    "title": "What Is SENSEX?",
+    "category": "Market Indices",
+    "description": "A clear guide to the S&P BSE SENSEX — India's oldest equity benchmark tracking 30 bellwether companies.",
+    "readTime": "3 min read",
+    "sections": [
+      {
+        "heading": "Understanding SENSEX",
+        "paragraphs": [
+          "SENSEX (short for Sensitive Index) is the benchmark index of the Bombay Stock Exchange (BSE), introduced in 1986 with a base year of 1978–79 (base value 100). It tracks 30 large, actively traded companies listed on the BSE.",
+          "Like NIFTY 50, SENSEX uses free-float market capitalization weighting so that larger, widely held companies carry greater influence on index movements."
+        ]
+      },
+      {
+        "heading": "SENSEX vs. NIFTY 50",
+        "list": [
+          "Constituents: SENSEX includes 30 companies; NIFTY 50 includes 50 companies.",
+          "Exchange: SENSEX is BSE's flagship; NIFTY 50 is NSE's flagship.",
+          "Correlation: Both move very closely over time because they share India's largest blue-chip leaders."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-are-shares",
+    "title": "What Are Shares?",
+    "category": "Foundations",
+    "description": "Learn what owning a share means, the difference between equity and preference shares, and how shareholders earn returns.",
+    "readTime": "3 min read",
+    "sections": [
+      {
+        "heading": "Fractional Ownership",
+        "paragraphs": [
+          "A share (or stock) represents a unit of fractional ownership in a company. If a company has 10 lakh shares and you hold 1,000 shares, you own 0.1% of that business.",
+          "In India, shares are held electronically in a Demat (Dematerialized) account maintained with depositories NSDL or CDSL."
+        ]
+      },
+      {
+        "heading": "How Shareholders Earn Returns",
+        "list": [
+          "Capital Appreciation: Share value rises over time as the company grows its earnings.",
+          "Dividends: Periodic cash distributions paid out of company profits.",
+          "Voting Rights: Equity shareholders can vote on major corporate resolutions."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-is-ipo",
+    "title": "What Is an IPO (Initial Public Offering)?",
+    "category": "Primary Market",
+    "description": "How private companies go public in India, book-building price bands, ASBA applications, and listing day mechanics.",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "From Private to Public",
+        "paragraphs": [
+          "An Initial Public Offering (IPO) is the process by which a privately held company offers its shares to public investors for the first time and lists on a stock exchange like NSE or BSE.",
+          "Most Indian IPOs use a book-building mechanism, where a price band is announced and investors place bids within that range."
+        ]
+      },
+      {
+        "heading": "Investor Categories in Indian IPOs",
+        "list": [
+          "Retail Individual Investors (RII): Individuals applying up to ₹2 lakh.",
+          "Non-Institutional Investors (NII / HNI): Larger individual and corporate bids.",
+          "Qualified Institutional Buyers (QIB): Mutual funds, banks, insurers, and foreign funds."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-is-market-cap",
+    "title": "What Is Market Capitalization?",
+    "category": "Valuation & Metrics",
+    "description": "Learn the formula for market cap and how SEBI classifies Large-Cap, Mid-Cap, and Small-Cap companies in India.",
+    "readTime": "3 min read",
+    "sections": [
+      {
+        "heading": "Formula and Meaning",
+        "paragraphs": [
+          "Market Capitalization (Market Cap) equals a company's current share price multiplied by its total number of outstanding shares. It measures the market's total valuation of a company's equity — not merely the price of a single share.",
+          "A ₹500 share can belong to a smaller company than a ₹100 share if the latter has far more shares outstanding."
+        ]
+      },
+      {
+        "heading": "SEBI Market-Cap Classification",
+        "list": [
+          "Large-Cap: Top 100 companies by full market capitalization.",
+          "Mid-Cap: Companies ranked 101st to 250th.",
+          "Small-Cap: Companies ranked 251st and beyond."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-is-pe-ratio",
+    "title": "What Is P/E Ratio (Price-to-Earnings)?",
+    "category": "Valuation & Metrics",
+    "description": "Understand how the P/E ratio measures how much investors pay for every rupee of company earnings, and its limitations.",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "Calculating P/E Ratio",
+        "paragraphs": [
+          "The Price-to-Earnings (P/E) ratio divides a company's share price by its Earnings Per Share (EPS). For example, if a stock trades at ₹1,000 and earns ₹50 per share annually, its P/E ratio is 20x.",
+          "Investors compare Trailing P/E (based on past 12 months' earnings) with Forward P/E (based on estimated future earnings)."
+        ]
+      },
+      {
+        "heading": "How to Interpret P/E Responsibly",
+        "list": [
+          "Compare Within Industry: Software or FMCG firms often trade at higher P/Es than cyclical metals or utilities.",
+          "Growth Context: Higher expected earnings growth can justify a higher P/E.",
+          "Limitations: P/E is less useful for loss-making firms or banks (where Price-to-Book is often preferred)."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-are-dividends",
+    "title": "What Are Dividends?",
+    "category": "Valuation & Metrics",
+    "description": "Learn how companies distribute profits to shareholders, ex-dividend dates, dividend yield, and payout ratios.",
+    "readTime": "3 min read",
+    "sections": [
+      {
+        "heading": "Understanding Dividend Distributions",
+        "paragraphs": [
+          "A dividend is a portion of a company's profit distributed to shareholders, usually in cash per share. Mature companies with steady cash flows (such as utilities, IT, and FMCG leaders) often pay regular dividends, whereas high-growth companies may reinvest profits instead.",
+          "Dividend Yield expresses annual dividend per share as a percentage of the share price."
+        ]
+      },
+      {
+        "heading": "Important Dividend Dates",
+        "list": [
+          "Declaration Date: Board announces the dividend amount.",
+          "Ex-Dividend Date: You must own the shares before this date to receive the dividend.",
+          "Record Date: Company checks shareholder register to finalize eligible recipients."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-is-fundamental-analysis",
+    "title": "What Is Fundamental Analysis?",
+    "category": "Analysis Methods",
+    "description": "A structured framework for evaluating a business's intrinsic value using financial statements, competitive moats, and management quality.",
+    "readTime": "5 min read",
+    "sections": [
+      {
+        "heading": "Evaluating the Underlying Business",
+        "paragraphs": [
+          "Fundamental analysis studies a company's financial health, industry position, and economic environment to estimate its long-term intrinsic value.",
+          "It combines quantitative analysis (Income Statement, Balance Sheet, Cash Flow Statement) with qualitative factors (competitive moat, corporate governance, and capital allocation)."
+        ]
+      },
+      {
+        "heading": "Core Ratios in Fundamental Analysis",
+        "list": [
+          "ROE & ROCE: Measure capital efficiency and profitability.",
+          "Debt-to-Equity: Evaluates financial leverage and balance-sheet safety.",
+          "Operating Cash Flow vs. Net Profit: Checks whether accounting profits convert into real cash."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-is-technical-analysis",
+    "title": "What Is Technical Analysis?",
+    "category": "Analysis Methods",
+    "description": "An introduction to price charts, trading volume, support and resistance, and moving averages used by market participants.",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "Reading Price and Volume",
+        "paragraphs": [
+          "Technical analysis studies historical price action and trading volume to identify recurring supply-demand patterns and trend momentum. Unlike fundamental analysis, it focuses on market behavior rather than financial statements.",
+          "Participants commonly use candlestick charts to observe open, high, low, and close prices across timeframes."
+        ]
+      },
+      {
+        "heading": "Commonly Studied Concepts",
+        "list": [
+          "Support & Resistance: Price zones where buying or selling interest has historically emerged.",
+          "Moving Averages (e.g., 50-DMA, 200-DMA): Smooth out price noise to show trend direction.",
+          "Volume Confirmation: High volume during a price move indicates stronger participation."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "bull-and-bear-markets",
+    "title": "What Are Bull and Bear Markets?",
+    "category": "Market Cycles",
+    "description": "Understand the psychology, economic drivers, and risk management principles behind rising (bull) and declining (bear) market cycles.",
+    "readTime": "3 min read",
+    "sections": [
+      {
+        "heading": "Defining Market Regimes",
+        "paragraphs": [
+          "A bull market describes a prolonged period of rising equity prices, typically supported by strong corporate earnings, economic expansion, and investor optimism.",
+          "A bear market is commonly defined as a decline of 20% or more from recent market highs, often driven by earnings slowdowns, tight liquidity, or macroeconomic shocks."
+        ]
+      },
+      {
+        "heading": "Educational Takeaways for Beginners",
+        "list": [
+          "Cycles Are Normal: Both bull and bear phases are recurring features of equity markets.",
+          "Avoid Emotional Extremes: Euphoria near peaks and panic near bottoms often hurt long-term outcomes.",
+          "Asset Allocation: Diversification helps manage portfolio drawdowns during bear phases."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-are-etfs",
+    "title": "What Are ETFs (Exchange Traded Funds)?",
+    "category": "Investment Vehicles",
+    "description": "Learn how Exchange Traded Funds combine index diversification with stock-like intraday liquidity and low expense ratios.",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "How ETFs Work",
+        "paragraphs": [
+          "An Exchange Traded Fund (ETF) is a basket of securities — such as stocks tracking the NIFTY 50, bonds, or gold — that trades on a stock exchange just like an individual share.",
+          "Because most ETFs passively track an index rather than paying active fund managers, their annual expense ratios are typically very low."
+        ]
+      },
+      {
+        "heading": "Key Things to Check Before Studying an ETF",
+        "list": [
+          "Tracking Error: How closely the ETF's returns match its underlying benchmark index.",
+          "Liquidity & Bid-Ask Spread: Daily trading volume and gap between buy and sell quotes.",
+          "Expense Ratio: Annual management fee deducted from fund assets."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-are-mutual-funds",
+    "title": "What Are Mutual Funds?",
+    "category": "Investment Vehicles",
+    "description": "A beginner's guide to pooled investing in India: Equity, Debt, and Hybrid funds, NAV, SIPs, and Direct vs. Regular plans.",
+    "readTime": "4 min read",
+    "sections": [
+      {
+        "heading": "Pooled Professional Management",
+        "paragraphs": [
+          "A mutual fund pools money from many investors to invest in a diversified portfolio of stocks, bonds, or money-market instruments, managed by an Asset Management Company (AMC) regulated by SEBI.",
+          "Each investor holds units priced at the Net Asset Value (NAV), calculated at the end of every trading day."
+        ]
+      },
+      {
+        "heading": "Core Mutual Fund Concepts",
+        "list": [
+          "SIP (Systematic Investment Plan): Investing a fixed amount at regular intervals to benefit from rupee-cost averaging.",
+          "Direct vs. Regular Plan: Direct plans have lower expense ratios because no distributor commission is charged.",
+          "Asset Categories: Equity (growth), Debt (stability/income), and Hybrid (balanced mix)."
+        ]
+      }
+    ]
+  }
+]

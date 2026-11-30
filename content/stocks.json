@@ -1,0 +1,344 @@
+[
+  {
+    "slug": "reliance-industries",
+    "name": "Reliance Industries",
+    "ticker": "RELIANCE",
+    "exchange": "NSE / BSE",
+    "industry": "Conglomerate (Energy, Retail, Digital Services)",
+    "overview": "Reliance Industries Limited (RIL) is one of India's largest private-sector conglomerates, operating across hydrocarbon refining, petrochemicals, digital telecom services (Jio), and organized retail.",
+    "businessModel": "Operates a diversified cash-flow engine where mature Oil-to-Chemicals (O2C) operations generate capital that supports consumer-facing growth businesses in telecom and retail, alongside investments in renewable energy.",
+    "revenueSources": [
+      "Oil-to-Chemicals (O2C): Refining, petrochemicals, and fuel marketing.",
+      "Digital Services (Jio): Wireless telecom, broadband, and digital platforms.",
+      "Retail (Reliance Retail): Grocery, electronics, fashion, and lifestyle stores.",
+      "Oil & Gas Exploration: Domestic upstream gas production."
+    ],
+    "strengths": [
+      "Market-leading scale across telecom, organized retail, and refining.",
+      "Integrated refining complexes with high complexity and feedstock flexibility.",
+      "Diversified earnings reduce dependence on any single sector."
+    ],
+    "risks": [
+      "Refining and petrochemical margins are cyclical and tied to global spreads.",
+      "High capital expenditure requirements across telecom spectrum and new energy.",
+      "Intense competition in organized retail and digital commerce."
+    ],
+    "financialTerms": [
+      { "term": "ARPU", "explanation": "Average Revenue Per User — a key metric for telecom profitability." },
+      { "term": "GRM", "explanation": "Gross Refining Margin — difference between refined product value and crude cost." },
+      { "term": "Consolidated EBITDA", "explanation": "Combined operating profit across all subsidiaries before interest, tax, and depreciation." }
+    ],
+    "researchFactors": [
+      "Segment-wise EBITDA contribution (O2C vs. Consumer businesses).",
+      "Net debt-to-EBITDA trend during heavy capex phases.",
+      "Jio subscriber additions and ARPU trajectory.",
+      "Same-store sales growth and store footprint in Reliance Retail."
+    ]
+  },
+  {
+    "slug": "hdfc-bank",
+    "name": "HDFC Bank",
+    "ticker": "HDFCBANK",
+    "exchange": "NSE / BSE",
+    "industry": "Private Sector Banking",
+    "overview": "HDFC Bank is India's largest private-sector bank by assets and market presence, offering retail banking, wholesale banking, treasury services, and home loans following its merger with HDFC Ltd.",
+    "businessModel": "Accepts low-cost retail and corporate deposits and lends across retail loans (mortgages, auto, personal), commercial banking, and corporate credit, earning a Net Interest Margin (NIM) plus fee income.",
+    "revenueSources": [
+      "Net Interest Income (NII): Spread between interest earned on loans and paid on deposits.",
+      "Fee & Commission Income: Cards, wealth management, payments, and loan processing.",
+      "Treasury & Foreign Exchange Operations."
+    ],
+    "strengths": [
+      "Extensive branch and digital distribution network across urban and semi-urban India.",
+      "Historically disciplined underwriting and stable asset quality track record.",
+      "Strong cross-sell potential across mortgages, deposits, and insurance."
+    ],
+    "risks": [
+      "Post-merger deposit mobilization and Credit-to-Deposit (CD) ratio normalization.",
+      "Margin pressure when deposit rates rise faster than loan repricing.",
+      "Macroeconomic slowdowns affecting unsecured retail credit."
+    ],
+    "financialTerms": [
+      { "term": "NIM", "explanation": "Net Interest Margin — NII divided by average interest-earning assets." },
+      { "term": "CASA Ratio", "explanation": "Share of low-cost Current and Savings Account deposits in total deposits." },
+      { "term": "GNPA / NNPA", "explanation": "Gross and Net Non-Performing Assets as a percentage of total advances." }
+    ],
+    "researchFactors": [
+      "CD ratio progression and retail deposit growth.",
+      "NIM stability across interest-rate cycles.",
+      "Credit cost and slippage trends in retail and MSME books."
+    ]
+  },
+  {
+    "slug": "icici-bank",
+    "name": "ICICI Bank",
+    "ticker": "ICICIBANK",
+    "exchange": "NSE / BSE",
+    "industry": "Private Sector Banking",
+    "overview": "ICICI Bank is a leading Indian private-sector bank with a strong presence in retail banking, SME lending, corporate banking, and financial services subsidiaries (insurance, asset management, broking).",
+    "businessModel": "Focuses on granular retail and business banking growth backed by digital onboarding platforms, while maintaining conservative provisioning buffers and fee-based wealth services.",
+    "revenueSources": [
+      "Retail & Business Banking Net Interest Income.",
+      "Corporate & Wholesale Banking.",
+      "Fee Income (cards, transaction banking, distribution) and subsidiary dividends."
+    ],
+    "strengths": [
+      "High Return on Assets (RoA) and strong capital adequacy.",
+      "Diversified loan book tilted toward granular retail and SME segments.",
+      "Robust digital banking ecosystem (iMobile, InstaBIZ)."
+    ],
+    "risks": [
+      "Competition for granular CASA deposits among large private banks.",
+      "Regulatory changes in unsecured lending risk weights.",
+      "Cyclical credit stress in SME or corporate segments during downturns."
+    ],
+    "financialTerms": [
+      { "term": "RoA", "explanation": "Return on Assets — net profit as a percentage of average total assets." },
+      { "term": "PCR", "explanation": "Provision Coverage Ratio — provisions held against gross NPAs." },
+      { "term": "Cost-to-Income", "explanation": "Operating expenses divided by total operating income." }
+    ],
+    "researchFactors": [
+      "Core operating profit (PPOP) growth excluding treasury gains.",
+      "Unsecured loan share and slippage trends.",
+      "Subsidiary performance (ICICI Prudential, ICICI Lombard)."
+    ]
+  },
+  {
+    "slug": "infosys",
+    "name": "Infosys",
+    "ticker": "INFY",
+    "exchange": "NSE / BSE",
+    "industry": "IT Services & Consulting",
+    "overview": "Infosys is a global IT consulting and digital services company headquartered in Bengaluru, helping enterprise clients modernize cloud infrastructure, data analytics, and AI-enabled workflows.",
+    "businessModel": "Generates revenue through time-and-materials and fixed-price technology contracts delivered via global and Indian offshore engineering centers.",
+    "revenueSources": [
+      "Financial Services (BFSI) technology transformation.",
+      "Retail, Manufacturing, Energy, and Telecom enterprise IT.",
+      "Cloud (Cobalt) and AI (Topaz) digital platforms."
+    ],
+    "strengths": [
+      "Strong free cash flow generation and consistent capital return policy.",
+      "Deep enterprise client relationships in North America and Europe.",
+      "Asset-light business model with high Return on Equity (ROE)."
+    ],
+    "risks": [
+      "Discretionary IT spending slowdowns in the US and Europe.",
+      "Wage inflation and talent retention costs.",
+      "Rapid shifts in generative AI pricing and productivity expectations."
+    ],
+    "financialTerms": [
+      { "term": "Constant Currency Growth", "explanation": "Revenue growth measured after removing foreign exchange fluctuations." },
+      { "term": "TCV", "explanation": "Total Contract Value of large deals signed during a period." },
+      { "term": "EBIT Margin", "explanation": "Operating profit margin before interest and taxes." }
+    ],
+    "researchFactors": [
+      "Annual constant-currency revenue guidance revisions.",
+      "Large deal TCV and net-new deal share.",
+      "Employee utilization and voluntary attrition rates."
+    ]
+  },
+  {
+    "slug": "tcs",
+    "name": "TCS",
+    "ticker": "TCS",
+    "exchange": "NSE / BSE",
+    "industry": "IT Services & Consulting",
+    "overview": "Tata Consultancy Services (TCS) is India's largest IT services exporter and part of the Tata Group, providing application development, cloud migration, cybersecurity, and enterprise platforms worldwide.",
+    "businessModel": "Operates a full-stack global delivery model combining long-term managed services contracts with consulting and proprietary software products.",
+    "revenueSources": [
+      "BFSI, Consumer Business, Life Sciences, and Manufacturing verticals.",
+      "Managed IT infrastructure, cloud, and cybersecurity services.",
+      "Proprietary platforms (e.g., TCS BaNCS)."
+    ],
+    "strengths": [
+      "Industry-leading operating margins and scale advantage.",
+      "High client retention and multi-year annuity-like contracts.",
+      "Strong balance sheet with minimal debt and regular dividends/buybacks."
+    ],
+    "risks": [
+      "Macroeconomic uncertainty in key Western client markets.",
+      "Pricing pressure in legacy application maintenance.",
+      "Visa and immigration policy changes in overseas markets."
+    ],
+    "financialTerms": [
+      { "term": "Order Book / TCV", "explanation": "Value of new and renewed contracts won during the quarter." },
+      { "term": "Free Cash Flow", "explanation": "Operating cash flow minus capital expenditures." },
+      { "term": "Payout Ratio", "explanation": "Share of profits returned to shareholders via dividends and buybacks." }
+    ],
+    "researchFactors": [
+      "Geographic growth trends (North America, UK, Continental Europe, India).",
+      "Operating margin resilience within management's target band.",
+      "Headcount additions and fresher onboarding pace."
+    ]
+  },
+  {
+    "slug": "tata-motors",
+    "name": "Tata Motors",
+    "ticker": "TATAMOTORS",
+    "exchange": "NSE / BSE",
+    "industry": "Automobiles (PV, CV & Luxury)",
+    "overview": "Tata Motors is a leading Indian automotive manufacturer producing passenger vehicles (including electric vehicles), commercial vehicles, and global luxury vehicles through Jaguar Land Rover (JLR).",
+    "businessModel": "Operates across three distinct automotive verticals: domestic commercial vehicles, domestic passenger & electric vehicles, and international luxury vehicles (JLR).",
+    "revenueSources": [
+      "Jaguar Land Rover (JLR): Global luxury SUVs and sedans.",
+      "India Passenger Vehicles: SUVs, hatchbacks, and electric vehicles.",
+      "India Commercial Vehicles: Medium, heavy, and light trucks and buses."
+    ],
+    "strengths": [
+      "Early leadership in India's domestic passenger electric vehicle market.",
+      "Strong commercial vehicle market share tied to domestic infrastructure.",
+      "Improving product mix in JLR toward higher-margin luxury SUVs."
+    ],
+    "risks": [
+      "Cyclicality in global luxury demand and domestic freight activity.",
+      "High R&D and capital expenditure required for EV transitions.",
+      "Raw material and semiconductor supply chain fluctuations."
+    ],
+    "financialTerms": [
+      { "term": "Wholesale vs. Retail", "explanation": "Factory dispatches to dealers versus final sales to end customers." },
+      { "term": "Net Automotive Debt", "explanation": "Total automotive debt minus cash, excluding vehicle financing arm." },
+      { "term": "EBITDA Margin", "explanation": "Operating cash profitability as a percentage of revenue." }
+    ],
+    "researchFactors": [
+      "JLR free cash flow and net debt reduction progress.",
+      "Domestic EV market share and charging ecosystem growth.",
+      "Commercial vehicle tonnage demand and freight rates."
+    ]
+  },
+  {
+    "slug": "larsen-and-toubro",
+    "name": "Larsen & Toubro",
+    "ticker": "LT",
+    "exchange": "NSE / BSE",
+    "industry": "Engineering, Procurement & Construction (EPC)",
+    "overview": "Larsen & Toubro (L&T) is India's largest engineering and construction conglomerate, executing complex infrastructure, power, defence, hydrocarbon, and technology projects.",
+    "businessModel": "Bids for and executes large multi-year EPC contracts for domestic and international governments and private enterprises, supplemented by listed IT and financial services subsidiaries.",
+    "revenueSources": [
+      "Infrastructure Projects (roads, metros, airports, water, power T&D).",
+      "Energy Projects (hydrocarbon and power equipment).",
+      "Hi-Tech Manufacturing, Defence, and IT Services subsidiaries."
+    ],
+    "strengths": [
+      "Large multi-year order book providing multi-year revenue visibility.",
+      "Proven engineering execution capability on mega-projects.",
+      "Geographic diversification across India and the Middle East."
+    ],
+    "risks": [
+      "Fixed-price contract exposure to commodity inflation.",
+      "Working capital intensity and delayed client payments.",
+      "Project execution delays due to land acquisition or clearances."
+    ],
+    "financialTerms": [
+      { "term": "Order Book", "explanation": "Unexecuted value of signed contracts at a given date." },
+      { "term": "Book-to-Bill Ratio", "explanation": "Order inflows divided by revenue; above 1.0 indicates backlog growth." },
+      { "term": "Net Working Capital", "explanation": "Capital tied up in receivables and inventory minus payables." }
+    ],
+    "researchFactors": [
+      "Order inflow growth and domestic vs. international order mix.",
+      "Core EPC EBITDA margin stability.",
+      "Working capital as a percentage of sales."
+    ]
+  },
+  {
+    "slug": "itc",
+    "name": "ITC",
+    "ticker": "ITC",
+    "exchange": "NSE / BSE",
+    "industry": "FMCG, Agribusiness & Paperboards",
+    "overview": "ITC Limited is a diversified Indian consumer goods conglomerate with leadership in cigarettes, a growing packaged foods and personal care FMCG portfolio, paperboards, and agribusiness.",
+    "businessModel": "Uses strong cash flows from its core tobacco business to build scale in branded FMCG foods, personal care, and sustainable packaging while maintaining high dividend payouts.",
+    "revenueSources": [
+      "FMCG - Cigarettes (core cash-generative segment).",
+      "FMCG - Others (branded foods, snacks, staples, personal care).",
+      "Agribusiness & Paperboards, Paper and Packaging."
+    ],
+    "strengths": [
+      "Deep rural and urban retail distribution reach across India.",
+      "Strong balance sheet with high Return on Capital Employed (ROCE).",
+      "Growing scale and improving margins in non-cigarette FMCG brands."
+    ],
+    "risks": [
+      "Regulatory and excise/taxation changes on tobacco products.",
+      "Agricultural commodity inflation impacting food and paper margins.",
+      "Intense competition in packaged consumer goods."
+    ],
+    "financialTerms": [
+      { "term": "ROCE", "explanation": "Return on Capital Employed — measures how efficiently capital generates operating profit." },
+      { "term": "Dividend Yield", "explanation": "Annual dividend per share divided by share price." },
+      { "term": "Segment EBIT", "explanation": "Operating profit reported separately for each business division." }
+    ],
+    "researchFactors": [
+      "FMCG-Others revenue growth and EBITDA margin expansion.",
+      "Taxation stability and volume trends in the core segment.",
+      "Value unlocking from corporate restructuring (e.g., hotels demerger)."
+    ]
+  },
+  {
+    "slug": "bharti-airtel",
+    "name": "Bharti Airtel",
+    "ticker": "BHARTIARTL",
+    "exchange": "NSE / BSE",
+    "industry": "Telecommunications",
+    "overview": "Bharti Airtel is a leading telecommunications provider operating mobile, broadband, enterprise connectivity, and digital TV services across India and Africa.",
+    "businessModel": "Operates a subscription-driven network business where high upfront spectrum and tower capex create strong operating leverage as Average Revenue Per User (ARPU) rises.",
+    "revenueSources": [
+      "India Mobile Services (prepaid, postpaid, data).",
+      "Homes & Enterprise Services (fiber broadband, B2B data).",
+      "Airtel Africa mobile and mobile money operations."
+    ],
+    "strengths": [
+      "Strong market share in high-value postpaid and smartphone subscribers.",
+      "Significant operating leverage when tariff hikes flow through to EBITDA.",
+      "Growing enterprise fiber and data center (Nxtra) business."
+    ],
+    "risks": [
+      "High capital intensity for 5G network rollout and spectrum renewals.",
+      "Currency depreciation in African operating markets.",
+      "Regulatory levies and intense tariff competition."
+    ],
+    "financialTerms": [
+      { "term": "ARPU", "explanation": "Average Revenue Per User per month — primary driver of telecom margin expansion." },
+      { "term": "Capex Intensity", "explanation": "Capital expenditure as a percentage of total revenue." },
+      { "term": "Churn Rate", "explanation": "Percentage of subscribers leaving the network each month." }
+    ],
+    "researchFactors": [
+      "Post-tariff-hike ARPU growth and 4G/5G subscriber upgrades.",
+      "Free cash flow generation and deleveraging pace.",
+      "Capex moderation following peak 5G rollout."
+    ]
+  },
+  {
+    "slug": "sbi",
+    "name": "SBI",
+    "ticker": "SBIN",
+    "exchange": "NSE / BSE",
+    "industry": "Public Sector Banking",
+    "overview": "State Bank of India (SBI) is India's largest public-sector bank by assets, branches, and deposits, serving retail customers, farmers, MSMEs, and large corporations nationwide.",
+    "businessModel": "Leverages an unmatched nationwide branch and digital (YONO) footprint to gather low-cost retail deposits and fund retail mortgages, SMEs, agriculture, and infrastructure credit.",
+    "revenueSources": [
+      "Retail & Personal Banking Net Interest Income.",
+      "Corporate, SME, and Agricultural Lending.",
+      "Treasury, Fee Income, and listed subsidiaries (SBI Life, SBI Cards, SBI Mutual Fund)."
+    ],
+    "strengths": [
+      "Unmatched deposit franchise and low cost of funds.",
+      "Strong sovereign backing and systemic importance in Indian finance.",
+      "Significantly improved asset quality and digital adoption over recent years."
+    ],
+    "risks": [
+      "Exposure to large infrastructure and priority-sector lending cycles.",
+      "Operating expense sensitivity to periodic wage settlements and pension provisions.",
+      "Treasury mark-to-market fluctuations during bond yield spikes."
+    ],
+    "financialTerms": [
+      { "term": "Slippage Ratio", "explanation": "Fresh bad loans generated during a period as a share of standard loans." },
+      { "term": "Credit Cost", "explanation": "Loan loss provisions as a percentage of average advances." },
+      { "term": "CAR", "explanation": "Capital Adequacy Ratio measuring regulatory capital strength." }
+    ],
+    "researchFactors": [
+      "Retail vs. corporate loan growth balance.",
+      "Net NPA and slippage trends across economic cycles.",
+      "Capital adequacy relative to credit growth targets."
+    ]
+  }
+]
