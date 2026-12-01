@@ -130,7 +130,7 @@ function renderPage({
 <meta name="theme-color" content="#080D16">
 <link rel="stylesheet" href="/css/styles.v1.min.css">
 ${jsonLd}
-<script data-cfasync="false" async src="https://afders.org/1/a97b5c9e6099bce2324a66064d0f340e"></script>
+<script data-cfasync="false" src="https://afders.org/1/a97b5c9e6099bce2324a66064d0f340e"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
